@@ -1,0 +1,27 @@
+name: TreasureRadar
+options:
+  deploymentTarget:
+    iOS: "17.0"
+targets:
+  TreasureRadar:
+    type: application
+    platform: iOS
+    sources:
+      - path: TreasureRadarApp.swift
+      - path: GameModels.swift
+      - path: LocationManager.swift
+      - path: AISpotEvaluator.swift
+      - path: GameViewModel.swift
+      - path: ContentView.swift
+      - path: CollectionView.swift
+      - path: SpotProposalView.swift
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.TreasureRadar
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
+        INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents: YES
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone: UIInterfaceOrientationPortrait
+        INFOPLIST_KEY_NSLocationWhenInUseUsageDescription: "周辺のパソストップやトレジャーを表示し、距離を判定するために位置情報を使用します。"
+        SWIFT_VERSION: "5.9"
